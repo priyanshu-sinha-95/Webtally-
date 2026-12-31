@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><title>WebTally V3</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">W</span><span>WebTally <small>V3 workspace</small></span></div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="navigation">
+        <button class="nav-item active" data-view="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav-item" data-view="sales">▣ <span>POS & Sales</span></button>
+        <button class="nav-item" data-view="inventory">▤ <span>Inventory</span></button>
+        <button class="nav-item" data-view="contacts">♙ <span>Contacts</span></button>
+        <button class="nav-item" data-view="accounts">▥ <span>Accounting</span></button>
+        <button class="nav-item" data-view="invoices">▧ <span>Invoices</span></button>
+        <button class="nav-item" data-view="reports">◫ <span>Reports</span></button>
+        <button class="nav-item" data-view="settings">⚙ <span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="sync-status">Local mode · ready</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">BUSINESS WORKSPACE</div><h1 id="page-title">Dashboard</h1></div><div class="top-actions"><span class="online-pill">● Local-first</span><button class="avatar" title="Workspace">WT</button></div></header>
+      <section id="view" class="view"></section>
+      <footer>WebTally V3 <span>·</span> Local-first business workspace</footer>
+    </main>
+  </div>
+  <dialog id="modal"><form method="dialog" id="modal-form"><div class="modal-head"><h2 id="modal-title">Add item</h2><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="modal-body"></div><div class="modal-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="modal-save" value="default">Save</button></div></form></dialog>
+  <script src="app.js"></script>
+</body></html>
